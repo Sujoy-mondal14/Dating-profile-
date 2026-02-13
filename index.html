@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sujoy v0.1 | Full Stack Boyfriend</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="bg-hearts"></div>
+
+    <nav class="navbar">
+        <div class="logo">&lt;Sujoy /&gt;</div>
+        <ul class="nav-links">
+            <li><a href="#readme">README.md</a></li>
+            <li><a href="#terminal-section">Terminal</a></li>
+            <li><a href="#stack">Tech Stack</a></li>
+            <li><a href="#deploy">Deploy</a></li>
+        </ul>
+        <button id="theme-toggle" onclick="toggleTheme()">☀️ Light Mode</button>
+    </nav>
+
+    <header class="hero">
+        <h1 id="hero-title">Full Stack Boyfriend</h1>
+        <p class="subtitle">v0.1 Prototype Release | Licensed under MPL</p>
+        <div class="hero-actions">
+            <a href="#readme" class="btn-primary">View Documentation</a>
+            <a href="#deploy" class="btn-secondary">Install Now</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- README.md Section -->
+        <section id="readme" class="card">
+            <h2>// README.md</h2>
+            <div class="code-block readme-content">
+                <div class="code-header">
+                    <div class="dot red"></div>
+                    <div class="dot yellow"></div>
+                    <div class="dot green"></div>
+                    <span class="filename">README.md</span>
+                </div>
+
+                <h3>🚀 Description</h3>
+                <p>A high-performance, low-maintenance partner application designed to optimize your happiness. Stable
+                    release (mostly).</p>
+
+                <h3>✨ Unique Selling Points</h3>
+                <ul>
+                    <li><strong>Loyalty v1.0:</strong> 100% Uptime guaranteed.</li>
+                    <li><strong>Listening:</strong> Asynchronous processing enables active listening while gaming.</li>
+                    <li><strong>Cooking:</strong> <code>npm install pasta</code> works perfectly.</li>
+                </ul>
+
+                <h3>🛠️ Tech Stack & Skills</h3>
+                <div class="skill-grid">
+                    <div class="skill-item">
+                        <span class="skill-name">Cuddling</span>
+                        <div class="skill-bar">
+                            <div class="fill" style="width: 100%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Humor</span>
+                        <div class="skill-bar">
+                            <div class="fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Patience</span>
+                        <div class="skill-bar">
+                            <div class="fill" style="width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>📦 Installation</h3>
+                <pre><code class="language-bash">npm install --save-forever sujoy-boyfriend</code></pre>
+            </div>
+        </section>
+
+        <section id="gift-section" class="card">
+            <h2>// Hidden Assets</h2>
+            <p>Click to unzip the surprise package.</p>
+            <div class="gift-box" onclick="openGift()">
+                <div class="lid"></div>
+                <div class="box"></div>
+            </div>
+            <div id="rizz-output" class="hidden"></div>
+        </section>
+
+        <section id="terminal-section" class="card">
+            <h2>// Terminal of Love</h2>
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="dot red"></div>
+                    <div class="dot yellow"></div>
+                    <div class="dot green"></div>
+                    <span class="terminal-title">bash --login</span>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <div class="terminal-line">Welcome to HeartOS v1.0</div>
+                    <div class="terminal-line">Type 'help', 'date', or 'sudo love' to interact.</div>
+                </div>
+                <div class="terminal-input-area">
+                    <span class="prompt">user@heart:~$</span>
+                    <input type="text" id="terminal-input" onkeypress="handleTerminal(event)">
+                </div>
+            </div>
+        </section>
+
+        <section id="stack" class="card">
+            <h2>// Compatibility Build</h2>
+            <p>Run unit tests on our future.</p>
+            <div class="compiler-box">
+                <input type="text" id="user-name" placeholder="const partnerName = ?">
+                <select id="user-stack">
+                    <option value="js">JavaScript (We click)</option>
+                    <option value="python">Python (Snake charming?)</option>
+                    <option value="html">HTML (Structural integrity)</option>
+                    <option value="css">CSS (You have style)</option>
+                </select>
+                <button id="btn-compile" onclick="compileLove()">💘 Run Compatibility Check</button>
+            </div>
+            <div id="compiler-output" class="hidden"></div>
+        </section>
+
+        <section id="deploy" class="card">
+            <h2>// Deploy to Production?</h2>
+            <p class="proposal-text">while(alive) { love(you); }</p>
+            <p>Ready to merge branches?</p>
+            <div class="buttons">
+                <button id="btn-yes" onclick="handleResponse(true)">💖 Be My Player 2</button>
+                <button id="btn-no" onclick="handleResponse(false)">💔 404 Love Not Found</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modals -->
+    <div id="modal-yes" class="modal hidden">
+        <div class="modal-content">
+            <h3>Build Successful! 🚀</h3>
+            <p>Connection established on port: ❤️</p>
+            <input type="text" id="partner-name" placeholder="Enter Player 2 Name">
+            <button onclick="submitName()">Connect to Database (IG)</button>
+        </div>
+    </div>
+
+    <div id="modal-no" class="modal hidden">
+        <div class="modal-content rose-theme">
+            <div class="rose-icon">💔</div>
+            <p>Deploy failed.</p>
+            <p class="small">Error: Connection refused by target machine.</p>
+            <button onclick="closeModal('modal-no')">Return to localhost</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
